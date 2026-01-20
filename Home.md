@@ -4,7 +4,7 @@
 Every statement is coordinate-grounded in the original PDF — no cloud egress, no probabilistic hallucination, no external telemetry.
 
 ## One-line mission
-Accelerate substantive testing, risk flagging, and disclosure consistency analysis using a fully on-premises agentic RAG system optimized for Apple Silicon (MLX + Qwen 2.5 72B).
+Accelerate substantive testing, risk flagging, and disclosure consistency analysis using a fully on-premises agentic RAG system optimized for Apple Silicon (MLX + local model, e.g. Qwen 2.5 72B).
 
 ## Core Differentiators
 
